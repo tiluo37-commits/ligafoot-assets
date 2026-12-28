@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<path d="M256 30 L440 90 V270 Q440 410 256 482 Q72 410 72 270 V90Z" fill="#0B2A5B" stroke="#FFD700" stroke-width="10"/>
+<text x="78" y="52" font-size="24" fill="#FFD700" text-anchor="middle">★</text><text x="104" y="52" font-size="24" fill="#FFD700" text-anchor="middle">★</text><text x="130" y="52" font-size="24" fill="#FFD700" text-anchor="middle">★</text><text x="156" y="52" font-size="24" fill="#FFD700" text-anchor="middle">★</text><text x="182" y="52" font-size="24" fill="#FFD700" text-anchor="middle">★</text>
+<path d="M256 95 Q220 150 120 130 Q170 200 235 190 L256 160 L277 190 Q342 200 392 130 Q292 150 256 95Z" fill="#FFFFFF"/>
+<circle cx="256" cy="130" r="26" fill="#FFD700"/><path d="M282 122 L312 134 L284 146Z" fill="#FF8C00"/>
+<circle cx="256" cy="255" r="52" fill="#FFFFFF" stroke="#111" stroke-width="5"/>
+<polygon points="256,228 282,247 272,278 240,278 230,247" fill="#111"/>
+<text x="120" y="345" font-family="Arial" font-size="30" font-weight="bold" fill="#FFD700">+13</text>
+<text x="345" y="345" font-family="Arial" font-size="30" font-weight="bold" fill="#FFD700">87+</text>
+<rect x="92" y="365" width="328" height="52" fill="#FFD700"/>
+<text x="256" y="400" font-family="Arial" font-size="30" font-weight="bold" fill="#0B2A5B" text-anchor="middle">EFTIKHAR KITI F.C.</text>
+</svg>
