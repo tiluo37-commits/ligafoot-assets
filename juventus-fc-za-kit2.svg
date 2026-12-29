@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<path d="M176 62 L96 92 L52 196 L132 226 L132 452 L380 452 L380 226 L460 196 L416 92 L336 62 Q256 112 176 62 Z" fill="#C62828" stroke="#FFFFFF" stroke-width="10" stroke-linejoin="round"/>
+<rect x="226" y="92" width="60" height="360" fill="#39C83C"/><path d="M176 62 Q256 112 336 62 L322 42 Q256 84 190 42 Z" fill="#FFFFFF"/>
+<path d="M52 196 L132 226 L132 258 L62 228 Z" fill="#FFFFFF"/><path d="M460 196 L380 226 L380 258 L450 228 Z" fill="#FFFFFF"/>
+<rect x="132" y="420" width="248" height="32" fill="#111111"/>
+<text x="256" y="250" font-family="Arial" font-size="44" font-weight="bold" fill="#FFFFFF" text-anchor="middle">JUV</text>
+</svg>
