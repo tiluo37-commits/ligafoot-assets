@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000">
+<path d="M500 15 L945 110 V520 C945 745 760 905 500 985 C240 905 55 745 55 520 V110 Z" fill="#111" stroke="#fff" stroke-width="18"/>
+<path d="M500 55 L905 140 V515 C905 715 740 860 500 935 C260 860 95 715 95 515 V140 Z" fill="#fff"/>
+<text x="500" y="185" text-anchor="middle" font-family="Arial Black,Arial" font-size="92" font-weight="900" fill="#111">BLACK CATS</text>
+<text x="500" y="255" text-anchor="middle" font-family="Arial" font-size="54" font-weight="700" letter-spacing="18" fill="#111">F C</text>
+<!-- panther silhouette leaping -->
+<path fill="#111" d="M210 520 C260 430 360 380 480 390 L600 360 L700 300 L735 345 L660 420 C720 450 770 520 790 610 L735 625 C700 555 640 515 560 505 L500 600 L430 585 L480 500 C390 500 310 540 255 610 L205 580 Z M700 300 L790 250 L815 300 L740 355 Z"/>
+<circle cx="705" cy="330" r="10" fill="#fff"/>
+<!-- ball -->
+<circle cx="500" cy="720" r="105" fill="#fff" stroke="#111" stroke-width="14"/>
+<polygon points="500,660 555,700 535,765 465,765 445,700" fill="#111"/>
+<path d="M500 615 V660 M600 675 L555 700 M565 795 L535 765 M435 795 L465 765 M400 675 L445 700" stroke="#111" stroke-width="10"/>
+<text x="500" y="895" text-anchor="middle" font-family="Arial" font-size="52" font-weight="900" letter-spacing="8" fill="#111">EST. 1968</text>
+</svg>

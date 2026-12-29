@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000">
+<path d="M350 60 L150 130 L60 380 L245 450 L245 940 L755 940 L755 450 L940 380 L850 130 L650 60 C620 150 380 150 350 60 Z" fill="#111111" stroke="#111" stroke-width="16"/>
+<path d="M350 60 C380 150 620 150 650 60 L610 45 C580 115 420 115 390 45 Z" fill="#ffffff"/>
+<path d="M245 450 L60 380 L85 315 L245 380 Z M755 450 L940 380 L915 315 L755 380 Z" fill="#ffffff"/>
+<polygon points="260,300 350,300 305,390" fill="#ffffff" opacity="0.9"/><polygon points="350,300 440,300 395,390" fill="#ffffff" opacity="0.9"/><polygon points="440,300 530,300 485,390" fill="#ffffff" opacity="0.9"/><polygon points="530,300 620,300 575,390" fill="#ffffff" opacity="0.9"/><polygon points="620,300 710,300 665,390" fill="#ffffff" opacity="0.9"/><polygon points="260,470 350,470 305,560" fill="#ffffff" opacity="0.55"/><polygon points="350,470 440,470 395,560" fill="#ffffff" opacity="0.55"/><polygon points="440,470 530,470 485,560" fill="#ffffff" opacity="0.55"/><polygon points="530,470 620,470 575,560" fill="#ffffff" opacity="0.55"/><polygon points="620,470 710,470 665,560" fill="#ffffff" opacity="0.55"/>
+<text x="500" y="700" text-anchor="middle" font-family="Arial Black,Arial" font-size="58" font-weight="900" fill="#ffffff">BLACK CATS</text>
+<text x="500" y="760" text-anchor="middle" font-family="Arial" font-size="40" font-weight="700" fill="#ffffff">1968</text>
+</svg>
